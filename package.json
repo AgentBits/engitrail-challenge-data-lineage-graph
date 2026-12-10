@@ -1,0 +1,21 @@
+{
+  "name": "engitrail-challenge-data-lineage-graph",
+  "version": "1.0.0",
+  "private": true,
+  "description": "EngiTrail data challenge: build table and column lineage from SQL and report what breaks when a column is dropped.",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/node": "24.19.2",
+    "typescript": "6.0.3",
+    "vitest": "5.1.0"
+  }
+}
